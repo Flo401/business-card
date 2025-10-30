@@ -1,0 +1,41 @@
+body {
+    margin: 20px;
+}
+.img{
+    width: 150px;
+}
+.card{
+    padding: 20px;
+    /*border: 1px dotted blue;*/
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    /*margin-right: auto;
+    margin-left: auto;*/
+    margin: 30px auto; /* or margin 0(top) auto(right) 0(bottom) auto(left) this is the same as margin-right: auto;
+    margin-left: auto;*/
+    text-align: center;
+    background: #CFC7D2;
+    border-bottom: 6px solid #BEA8AA;
+    animation-name: myAnimation;
+    animation-duration: 6s;
+}
+p:hover{
+    background: blanchedalmond;
+}
+@keyframes myAnimation {
+    from {background-color: rgb(0, 255, 76);}
+    to {background-color: rgb(0, 55, 255);}
+  }
+
+/*img:hover{
+    background: rgb(217, 9, 9);
+}
+*/
+
+/*
+.dotted-blue{
+    border: 1px dotted blue;
+    border-bottom: ;
+}
+*/
